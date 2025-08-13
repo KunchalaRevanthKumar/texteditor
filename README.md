@@ -1,6 +1,6 @@
-# 📝 Simple Code Editor using Python Tkinter
+# Simple Code Editor using Python Tkinter
 
-A lightweight and functional code/text editor** built using Python's Tkinter library.  
+A lightweight and functional code/text editor built using Python's Tkinter library.  
 Perfect for beginners who want to learn GUI programming in Python while building something practical.
 
 ## Features
